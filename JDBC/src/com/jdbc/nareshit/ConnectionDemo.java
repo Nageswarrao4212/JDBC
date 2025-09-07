@@ -14,4 +14,3 @@ public class ConnectionDemo {
 	}
 }
 
-// C:\Users\K N R Achary\git\repository6\JDBC
